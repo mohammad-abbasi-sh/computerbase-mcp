@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "description": "Unofficial read-only MCP server for ComputerBase — tech news, topics, downloads & article text.",
+  "name": "io.github.mohammad-abbasi-sh/computerbase-mcp",
+  "packages": [
+    {
+      "identifier": "computerbase-mcp",
+      "registryBaseUrl": "https://pypi.org",
+      "registryType": "pypi",
+      "transport": {
+        "type": "stdio"
+      },
+      "version": "0.1.0"
+    }
+  ],
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/mohammad-abbasi-sh/computerbase-mcp"
+  },
+  "title": "ComputerBase — latest tech news, search, topics, downloads & article text",
+  "version": "0.1.0",
+  "websiteUrl": "https://github.com/mohammad-abbasi-sh/computerbase-mcp"
+}
