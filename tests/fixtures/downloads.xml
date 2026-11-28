@@ -1,0 +1,575 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?xml-stylesheet href="/css/feed-atom.20230120.xsl" type="text/xsl"?>
+
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:webfeeds="http://webfeeds.org/rss/1.0" xml:lang="de">
+	<title>ComputerBase Downloads</title>
+	<subtitle>Unabhängiges Tech-Magazin</subtitle>
+	<link rel="self" type="application/atom+xml" href="https://www.computerbase.de/rss/downloads.xml"/>
+	<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/"/>
+	<link rel="hub" href="https://www.computerbase.de/api/websub"/>
+	<icon>https://www.computerbase.de/img/icon-512.png</icon>
+	<logo>https://www.computerbase.de/img/logo-feed.png</logo>
+	<rights>ComputerBase GmbH</rights>
+	<id>https://www.computerbase.de/rss/downloads.xml</id>
+	<updated>2026-11-28T09:44:00+01:00</updated>
+	<author>
+		<name>ComputerBase Redaktion</name>
+	</author>
+	<webfeeds:icon>https://www.computerbase.de/img/icon-512.png</webfeeds:icon>
+	<webfeeds:logo>https://www.computerbase.de/img/logo-blue.svg</webfeeds:logo>
+	<webfeeds:wordmark>https://www.computerbase.de/img/logo-blue.svg</webfeeds:wordmark>
+	<webfeeds:accentColor>#e84d0e</webfeeds:accentColor>
+	<webfeeds:related layout="card" target="browser"/>
+	<entry>
+		<title>Wine 11.23 Beta (Linux)</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/systemtools/wine/" />
+		<id>tag:computerbase.de,2026:downloadversion-107805</id>
+		<published>2026-11-28T09:44:00+01:00</published>
+		<updated>2026-11-28T09:44:00+01:00</updated>
+		<summary>Mit Wine können Linux/Unix-, FreeBSD- und macOS-Benutzer Windows-Programme ausführen, ohne Windows besitzen zu müssen. Wine ist eine freie Software und wird ständig weiterentwickelt, ebenso wird die Liste an unterstützten Anwendungen kontinuierlich erweitert.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>Fan Control V287</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/systemtools/fan-control/" />
+		<id>tag:computerbase.de,2026:downloadversion-107804</id>
+		<published>2026-11-28T09:44:00+01:00</published>
+		<updated>2026-11-28T09:44:00+01:00</updated>
+		<summary>Fan Control ermöglicht die individuelle Steuerung der im PC vorhandenen Lüfter. Dies kann manuell, abhängig von verschiedenen Temperaturquellen (CPU, GPU, Mainboard, Festplatten, .sensor-Datei) oder anhand von Lüfterkurven erfolgen. Die Konfigurationsmöglichkeiten sind umfassend, richten sich jedoch an fortgeschrittene Nutzer.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>PDF24 Creator 11.36.1</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/office/pdf/pdf24-creator/" />
+		<id>tag:computerbase.de,2026:downloadversion-107802</id>
+		<published>2026-11-27T21:52:00+01:00</published>
+		<updated>2026-11-27T21:52:00+01:00</updated>
+		<summary>PDF24 Creator ist ein Anwendungsprogramm zur Erstellung und Anzeige von PDF-Dateien aus jeder beliebigen Anwendung. Mit dem Tool können mehrere PDF-Dateien zusammengefügt sowie einzelne Seiten aus einer PDF-Datei extrahiert werden. Darüber hinaus wird auch die Verschlüsselung der Dateien unterstützt.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>Malwarebytes 5.30.0.4351 (macOS)</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/sicherheit/antimalware/malwarebytes/" />
+		<id>tag:computerbase.de,2026:downloadversion-107803</id>
+		<published>2026-11-27T21:52:00+01:00</published>
+		<updated>2026-11-27T21:52:00+01:00</updated>
+		<summary>Malwarebytes (MBAM) ist ein kostenloser Malware-Scanner ohne Echtzeitüberwachung. Benutzerdefinierte Scans ermöglichen es etwa nur bestimmte Ziele zu untersuchen oder bestimmte Fundkategorien wie potenziell unerwünschte Programme (PUP) zu ignorieren. Eine optionale Browsererweiterung soll zusätzlichen Schutz beim Surfen bieten.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>TightVNC 4.1.0</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/systemtools/netzwerk/tightvnc/" />
+		<id>tag:computerbase.de,2026:downloadversion-107800</id>
+		<published>2026-11-27T21:20:00+01:00</published>
+		<updated>2026-11-27T21:20:00+01:00</updated>
+		<summary>Mit TightVNC kann man auf andere PCs zugreifen. Diese Fernwartungssoftware ist eine Weiterentwicklung des Forschungsprojekts VNC. TightVNC wird benutzt, um sich von entfernten Orten auf andere PCs einzuloggen und diese zu steuern, die Bedienung benötigt etwas Einarbeitung.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>TightVNC 2.8.91</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/systemtools/netzwerk/tightvnc/" />
+		<id>tag:computerbase.de,2026:downloadversion-107801</id>
+		<published>2026-11-27T21:19:00+01:00</published>
+		<updated>2026-11-27T21:19:00+01:00</updated>
+		<summary>Mit TightVNC kann man auf andere PCs zugreifen. Diese Fernwartungssoftware ist eine Weiterentwicklung des Forschungsprojekts VNC. TightVNC wird benutzt, um sich von entfernten Orten auf andere PCs einzuloggen und diese zu steuern, die Bedienung benötigt etwas Einarbeitung.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>Everything 1.5.0.1425 Beta</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/office/dateimanager/everything/" />
+		<id>tag:computerbase.de,2026:downloadversion-107799</id>
+		<published>2026-11-27T20:22:00+01:00</published>
+		<updated>2026-11-27T20:22:00+01:00</updated>
+		<summary>Everything ist eine verbesserte Suchmaschine für den Windows-Rechner mit einigen Filterfunktionen. Beim Starten kann man entscheiden, ob die Anwendung einmalig oder als dauerhafter Dienst gestartet werden soll. Danach ist die Software direkt startklar und zudem selbsterklärend zu bedienen.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>FreeBSD 15.2 RC1</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/betriebssysteme/freebsd/" />
+		<id>tag:computerbase.de,2026:downloadversion-107797</id>
+		<published>2026-11-27T19:41:00+01:00</published>
+		<updated>2026-11-27T19:41:00+01:00</updated>
+		<summary>FreeBSD ist ein Betriebssystem für Server, Desktops und eingebettete Systeme, das auf zahlreichen Plattformen läuft. Es handelt sich um eine Weiterentwicklung von BSD, dem UNIX-Betriebssystem der University of California, Berkeley. Das System wird von einer großen Entwicklergruppe gepflegt und erweitert.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>Threema für Desktop 2.0 Beta 68</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/kommunikation/threema-desktop/" />
+		<id>tag:computerbase.de,2026:downloadversion-107798</id>
+		<published>2026-11-27T19:41:00+01:00</published>
+		<updated>2026-11-27T19:41:00+01:00</updated>
+		<summary>Threema für Desktop ist der plattformunabhängige Desktop-Client für den Schweizer Instant-Messaging-Dienst Threema. Dieser wirbt mit einem Fokus auf Datenschutz und Sicherheit und positioniert sich als Alternative zu WhatsApp, Telegram und Signal. Im Gegensatz zu diesen sind die mobilen Apps von Threema jedoch kostenpflichtig.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>Mozilla Firefox 162.0 Beta 3</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/browser/mozilla-firefox/" />
+		<id>tag:computerbase.de,2026:downloadversion-107796</id>
+		<published>2026-11-27T17:32:00+01:00</published>
+		<updated>2026-11-27T17:32:00+01:00</updated>
+		<summary>Mozilla Firefox ist ein schneller und sicherer Browser mit Unterstützung für Tabs, Rechtschreibprüfung, inkrementelle Suche, dynamische Lesezeichen, Phishing-Filter und die neuesten Web-Standards. Mit Erweiterungen (Add-ons) kann er an die persönlichen Bedürfnisse angepasst werden.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>Opera 141.0.6089.33</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/browser/opera/" />
+		<id>tag:computerbase.de,2026:downloadversion-107795</id>
+		<published>2026-11-27T17:29:00+01:00</published>
+		<updated>2026-11-27T17:29:00+01:00</updated>
+		<summary>Opera, vom gleichnamigen Software-Unternehmen, ist ein auf Chromium basierender Browser. Viele Funktionen sind somit bereits von der Konkurrenz bekannt, jedoch setzt Opera auch eigene Akzente und ermöglicht beispielsweise die Bedienung über Mausgesten.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>EPIM Mail 26.7.1</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/office/essentialpim-free/" />
+		<id>tag:computerbase.de,2026:downloadversion-107794</id>
+		<published>2026-11-27T17:26:00+01:00</published>
+		<updated>2026-11-27T17:26:00+01:00</updated>
+		<summary>EPIM Mail (zuvor „EssentialPIM Free“) ist ein E-Mail-Client und Managementsystem für persönliche Informationen. Nutzer erhalten eine komplette Terminplanungslösung, die auf jedem Desktop oder Wechseldatenträger Kalenderdaten, Kontakte, Aufgaben und Notizen auf eine einfach zu verwendende, konfigurierbare Weise verwaltet.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>Spotify 1.3.11.2657</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/audio-und-video/spotify/" />
+		<id>tag:computerbase.de,2026:downloadversion-107793</id>
+		<published>2026-11-27T17:25:00+01:00</published>
+		<updated>2026-11-27T17:25:00+01:00</updated>
+		<summary>Neben dem Web-Player bietet Spotify auch ein eigenständiges Programm zum Streamen von Musik. Der Medien-Player ist außerdem in der Lage, lokale Musikdateien zu erkennen und abzuspielen. Neben selbst erstellten Playlists bietet Spotify auch „Radio-Sender“ an, die ausschließlich Musik einer bestimmten Richtung spielen.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>WhatsApp 2.26.48.12 (macOS)</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/kommunikation/whatsapp/" />
+		<id>tag:computerbase.de,2026:downloadversion-107791</id>
+		<published>2026-11-27T17:22:00+01:00</published>
+		<updated>2026-11-27T17:22:00+01:00</updated>
+		<summary>WhatsApp ist der meistgenutzte Instant Messenger. Seinen Siegeszug trat WhatsApp ursprünglich als Android- und iOS-App an, seit einigen Jahren ist aber auch eine Nutzung auf dem Desktop möglich. Die Desktop-App wird dabei mit dem Smartphone gekoppelt, das nach wie vor zwingende Voraussetzung ist.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>WinMerge 2.16.60.2</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/office/dateimanager/winmerge/" />
+		<id>tag:computerbase.de,2026:downloadversion-107789</id>
+		<published>2026-11-27T17:21:00+01:00</published>
+		<updated>2026-11-27T17:21:00+01:00</updated>
+		<summary>WinMerge ist eine freie Software zum Vergleichen und Zusammenführen von Ordnern, Dateien, Tabellen, Bildern und Texten. Unterschiede werden nicht nur hervorgehoben, gewünschte Änderungen lassen sich auch direkt vornehmen. So kann WinMerge Verzeichnisse synchronisieren oder als Editor mit Syntaxhervorhebung genutzt werden.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>MyPhoneExplorer 2.4</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/office/dateitransfer/myphoneexplorer/" />
+		<id>tag:computerbase.de,2026:downloadversion-107790</id>
+		<published>2026-11-27T17:21:00+01:00</published>
+		<updated>2026-11-27T17:21:00+01:00</updated>
+		<summary>MyPhoneExplorer ist ein Verwaltungs- und Synchronisationsprogramm für Android-Smartphones. Es synchronisiert Adressbuch, Kalender, Notizen, SMS und weitere Daten zwischen Handy und Computer und unterstützt den Austausch mit vielen Programmen wie Outlook, Thunderbird und Seamonkey.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>ShareX 22.5.0</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/foto-und-grafik/sharex/" />
+		<id>tag:computerbase.de,2026:downloadversion-107788</id>
+		<published>2026-11-27T17:20:00+01:00</published>
+		<updated>2026-11-27T17:20:00+01:00</updated>
+		<summary>Mit ShareX lassen sich Screenshots von einzelnen Fenstern oder ganzen Bildschirmen erstellen. Das Programm kommt auch mit Multi-Monitor-Systemen zurecht. Die Aufnahmen können im Anschluss bearbeitet und in die Cloud geladen werden. ShareX unterstützt dabei eine Vielzahl an unterschiedlichen Online-Diensten.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>SmartFTP 10.0 Build 3336</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/office/dateitransfer/smartftp/" />
+		<id>tag:computerbase.de,2026:downloadversion-107787</id>
+		<published>2026-11-27T17:19:00+01:00</published>
+		<updated>2026-11-27T17:19:00+01:00</updated>
+		<summary>Dieser FTP-Client zeichnet sich durch seine einfache Handhabung sowie integriertem FXP-Support aus. Des Weiteren ist die Integration in Windows durch Drag &amp; Drop gelungen. TLS-Unterstützung für verschlüsselte Verbindungen ist genauso an Bord wie die Möglichkeit der Verwendung des Internet-Protokolls IPv6.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>FrostWire 7.1.6</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/office/dateitransfer/frostwire/" />
+		<id>tag:computerbase.de,2026:downloadversion-107786</id>
+		<published>2026-11-27T07:15:00+01:00</published>
+		<updated>2026-11-27T07:15:00+01:00</updated>
+		<summary>FrostWire ist ein Download-Manager und Austauschplattform für Dateien aller Art, inklusive Torrent-Unterstützung. Neben der Möglichkeit, Dateien aus dem Internet zu laden oder mit anderen zu teilen, lassen sich auch zahlreiche Formate direkt in FrostWire wiedergeben. Eine funktionale Suchmaschine ist ebenfalls integriert.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>YUMI Py 1.1.14</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/systemtools/festplatten/yumi/" />
+		<id>tag:computerbase.de,2026:downloadversion-107785</id>
+		<published>2026-11-27T07:13:00+01:00</published>
+		<updated>2026-11-27T07:13:00+01:00</updated>
+		<summary>YUMI (Your USB Multiboot Installer) ist ein Tool zum einfachen Erstellen eines multi-bootfähigen Mediums mit mehreren ISOs. Es unterstützt die Boot-Modi Legacy BIOS und UEFI sowie die Formatierung im exFAT-Dateisystem. Für die Erstellung ist lediglich ein externes Speichermedium erforderlich.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>FotoSketcher Studio 4.80 Beta 1</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/foto-und-grafik/fotosketcher/" />
+		<id>tag:computerbase.de,2026:downloadversion-107784</id>
+		<published>2026-11-27T07:11:00+01:00</published>
+		<updated>2026-11-27T07:11:00+01:00</updated>
+		<summary>FotoSketcher Studio ist ein kostenloses Programm, mit dem man Digitalfotos zu Kunstwerken werden lassen kann. Die eigenen Porträts und Fotos lassen sich in ein Gemälde, eine Skizze oder eine Zeichnung verwandeln. Verschiedene Stile, Gemälde und Maltechniken stehen zur Verfügung (z. B. Bleistiftskizze, Federzeichnung, etc.).</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>GitHub Desktop 3.7.1</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/systemtools/entwicklung/github-desktop/" />
+		<id>tag:computerbase.de,2026:downloadversion-107777</id>
+		<published>2026-11-27T07:08:00+01:00</published>
+		<updated>2026-11-27T07:08:00+01:00</updated>
+		<summary>GitHub Desktop ist die lokale Anwendung zur bekannten Software-Entwicklungsplattform GitHub. Sie verwendet wie das Online-Pendant die Versionsverwaltung Git, aber erleichtert das Arbeiten für Entwickler durch einige Komfortfunktionen und eine bessere Übersichtlichkeit. GitHub Desktop ist kostenlose und freie Software (MIT-Lizenz).</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>croc 11.6.7</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/office/dateitransfer/croc/" />
+		<id>tag:computerbase.de,2026:downloadversion-107783</id>
+		<published>2026-11-27T07:07:00+01:00</published>
+		<updated>2026-11-27T07:07:00+01:00</updated>
+		<summary>croc ist ein freies und plattformunabhängiges Kommandozeilentool zum einfachen und sicheren Versenden von Dateien zwischen zwei Computern. Der Dateiversand erfolgt nach der Eingabe einer Passphrase Ende-zu-Ende-verschlüsselt (PAKE) entweder über das lokale Netzwerk oder über das Internet.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>HyperSnap 10.5.4</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/foto-und-grafik/hypersnap/" />
+		<id>tag:computerbase.de,2026:downloadversion-107782</id>
+		<published>2026-11-27T07:06:00+01:00</published>
+		<updated>2026-11-27T07:06:00+01:00</updated>
+		<summary>HyperSnap ist ein umfangreiches, aber dennoch leicht zu bedienendes Screenshot-Programm. Es kommt sowohl mit 3D-Spielen als auch mit Videos klar, lässt sich aber auch ganz klassisch zum Ablichten der Fenster von Windows-Anwendungen einsetzen. Durch Betätigen der „Druck“-Taste wird ein Screenshot in die Zwischenablage kopiert.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>Telegram Desktop 7.4.7</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/kommunikation/telegram-desktop/" />
+		<id>tag:computerbase.de,2026:downloadversion-107781</id>
+		<published>2026-11-27T07:05:00+01:00</published>
+		<updated>2026-11-27T07:05:00+01:00</updated>
+		<summary>Telegram Desktop ermöglicht die Nutzung des Instant Messengers Telegram auf den Desktop-Betriebssystemen Windows, Linux und macOS. Telegram Desktop wird dazu mit der auf einem Smartphone installierten Telegram-App gekoppelt.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>Microsoft Power Automate for desktop 2.74.215.26322</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/systemtools/microsoft-power-automate-desktop/" />
+		<id>tag:computerbase.de,2026:downloadversion-107780</id>
+		<published>2026-11-26T20:17:00+01:00</published>
+		<updated>2026-11-26T20:17:00+01:00</updated>
+		<summary>Microsofts Power Automate for desktop (zuvor „Power Automate Desktop“) ist eine Automatisierungssoftware für Laien wie Profis. Das Besondere ist, dass es zur Nutzung von Power Automate keine Programmierkenntnisse benötigt. Stattdessen wählt man über eine übersichtliche GUI gewünschte Aktionen aus und erstellt damit einen „Flow“.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>MSI Mystic Light 3.0.0.72</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/systemtools/msi-mystic-light/" />
+		<id>tag:computerbase.de,2026:downloadversion-107779</id>
+		<published>2026-11-26T20:15:00+01:00</published>
+		<updated>2026-11-26T20:15:00+01:00</updated>
+		<summary>MSI Mystic Light funktioniert nicht nur mit Hardware von MSI selbst. Zahlreiche andere Anbieter ermöglichen die Steuerung über MSI Mystic Light. So gibt es kompatible RAM-Riegel oder Gehäuse, deren Beleuchtung sich über Mystic Light festlegen lässt.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>mp3Tag 3.37.1 Beta 2</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/audio-und-video/mp3tag/" />
+		<id>tag:computerbase.de,2026:downloadversion-107778</id>
+		<published>2026-11-26T20:13:00+01:00</published>
+		<updated>2026-11-26T20:13:00+01:00</updated>
+		<summary>Mp3tag ist ein Tool zum bequemen Editieren von ID3-Tags. Dabei beschränkt sich das Tool nicht nur auf die typischen Funktionen zum Speichern und Entfernen solcher ID3-Tags, sondern bietet darüber hinaus umfangreiche In- und Export-Optionen. Per Batch-Funktion lassen sich auch große Mengen an Dateien gleichzeitig bearbeiten.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>foobar2000 v2.26.4 preview 2026-11-26</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/audio-und-video/foobar2000/" />
+		<id>tag:computerbase.de,2026:downloadversion-107776</id>
+		<published>2026-11-26T20:11:00+01:00</published>
+		<updated>2026-11-26T20:11:00+01:00</updated>
+		<summary>foobar2000 ist ein vielseitiger Audioplayer für Windows und macOS. Er beherrscht alle aktuellen Formate (AAC, AIFF, AU, CD Audio, FLAC, MPC, MP1, MP2, MP3, MPEG-4 AAC, Musepack, SND, Speex, VOC, Vorbis, WAV, WavPack, WMA) und ist dabei sehr ressourcenschonend. foobar2000 kann zudem über etliche Plug-ins erweitert werden.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>Clonezilla 3.3.5-3 Stable (Debian)</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/sicherheit/backup/clonezilla/" />
+		<id>tag:computerbase.de,2026:downloadversion-107773</id>
+		<published>2026-11-26T17:13:00+01:00</published>
+		<updated>2026-11-26T17:13:00+01:00</updated>
+		<summary>Clonezilla ist eine Software zur Festplattenverwaltung mit Backup- und Recovery-Funktion und der Möglichkeit Festplatten zu klonen. Die Nutzung erfolgt über ein bootbares Live-Medium. Dabei werden sowohl Systeme mit UEFI, als auch mit Legacy BIOS unterstützt. Entsprechend sind Datenträger mit GPT oder MBR möglich.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>Clonezilla 20261126-stonking Alternative (Ubuntu)</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/sicherheit/backup/clonezilla/" />
+		<id>tag:computerbase.de,2026:downloadversion-107774</id>
+		<published>2026-11-26T17:12:00+01:00</published>
+		<updated>2026-11-26T17:12:00+01:00</updated>
+		<summary>Clonezilla ist eine Software zur Festplattenverwaltung mit Backup- und Recovery-Funktion und der Möglichkeit Festplatten zu klonen. Die Nutzung erfolgt über ein bootbares Live-Medium. Dabei werden sowohl Systeme mit UEFI, als auch mit Legacy BIOS unterstützt. Entsprechend sind Datenträger mit GPT oder MBR möglich.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>Avast Free Antivirus 26.12.11281 Beta</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/sicherheit/antimalware/avast-free-antivirus/" />
+		<id>tag:computerbase.de,2026:downloadversion-107772</id>
+		<published>2026-11-26T17:06:00+01:00</published>
+		<updated>2026-11-26T17:06:00+01:00</updated>
+		<summary>Das für den privaten, nicht kommerziellen Einsatz kostenlose Avast Free Antivirus ist absolute Freeware und steht der getrennt erhältlichen Pro Edition in fast nichts nach. Avast bietet einen residenten Hintergrundwächter und wird regelmäßig mit Virusdefinitionen auf den aktuellen Stand gebracht.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>Simple Firefox Backup 1.3</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/sicherheit/backup/simple-firefox-backup/" />
+		<id>tag:computerbase.de,2026:downloadversion-107770</id>
+		<published>2026-11-26T17:02:00+01:00</published>
+		<updated>2026-11-26T17:02:00+01:00</updated>
+		<summary>Simple Firefox Backup ermöglicht einfache Backups der Profildaten von Mozilla Firefox. Beim Sichern werden automatisch nur die wichtigsten Daten aus dem Profilordner in das Backup übertragen. Dazu zählen der Verlauf, die Lesezeichen, Passwörter und Cookies. Die Konfiguration erfolgt über eine INI-Datei.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>Joplin 3.8.4 Beta</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/office/joplin/" />
+		<id>tag:computerbase.de,2026:downloadversion-107769</id>
+		<published>2026-11-26T17:00:00+01:00</published>
+		<updated>2026-11-26T17:00:00+01:00</updated>
+		<summary>Joplin ist ein Open-Source Aufgabenplaner und Multifunktions-Notizbuch für viele Plattformen. Unterstützt werden Windows, Linux, macOS, iOS und Android. Die Daten lassen sich zwischen den Geräten und Plattformen synchronisieren, somit ist man immer und überall auf dem Laufenden. Die Software ist uneingeschränkt kostenlos nutzbar.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>WinMute 2.6.1.0</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/systemtools/winmute/" />
+		<id>tag:computerbase.de,2026:downloadversion-107768</id>
+		<published>2026-11-26T16:57:00+01:00</published>
+		<updated>2026-11-26T16:57:00+01:00</updated>
+		<summary>WinMute ist ein Tool zum automatischen Stummschalten von Audiogeräten mit zahlreichen Optionen. So lässt sich einfach verhindern, dass die Kollegen beim Verlassen des Arbeitsplatzes gestört werden oder dass die Mitbewohner der WG wegen eines versehentlich nicht verbundenen Headsets vom eigenen Medienkonsum erfahren.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>Bandizip 8.0 Beta 55</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/office/packprogramme/bandizip/" />
+		<id>tag:computerbase.de,2026:downloadversion-107767</id>
+		<published>2026-11-26T16:57:00+01:00</published>
+		<updated>2026-11-26T16:57:00+01:00</updated>
+		<summary>Bandizip ist ein vielseitiges Packprogramm zum Komprimieren von Dateien und zum Entpacken zahlreicher gängiger Archivformate wie RAR, ACE, ALZ, APK, ARJ, BH, BZ, BZ2, CAB, EGG, GZ, J2J, JAR, IMG, IPA, ISO, LHA, LZH, LZMA, PMA, TBZ, TBZ2, TGZ, TLZ, TXZ, UDF, WAR, WIM, XZ und Z.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>HWiNFO 8.61 Build 6130 Beta</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/systemtools/hwinfo/" />
+		<id>tag:computerbase.de,2026:downloadversion-107765</id>
+		<published>2026-11-26T16:55:00+01:00</published>
+		<updated>2026-11-26T16:55:00+01:00</updated>
+		<summary>HWiNFO informiert über alle Hardware-Komponenten eines PCs und deren Zustand. Dazu zählen Taktraten, Temperaturen und Spannungen von CPU, GPU und Arbeitsspeicher sowie Informationen zur Anbindung von HDDs und SSDs. Alle Daten können außerdem protokolliert werden.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>Opera GX 140.0.6074.73 Early Access</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/browser/opera-gx/" />
+		<id>tag:computerbase.de,2026:downloadversion-107763</id>
+		<published>2026-11-26T16:52:00+01:00</published>
+		<updated>2026-11-26T16:52:00+01:00</updated>
+		<summary>Opera GX ist ein Browser aus dem Hause Opera, welcher voll auf Gaming ausgerichtet ist. Neben dem visuellen Erscheinungsbild wurde auch unter der Haube einiges angepasst. Beispielsweise die feste Twitch-Integration oder die sogenannte GX Corner, in der man über anstehende Spiele-Releases für sämtliche Plattformen informiert wird.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>Heroic Games Launcher 3.0.0 Beta 1</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/games/heroic-games-launcher/" />
+		<id>tag:computerbase.de,2026:downloadversion-107762</id>
+		<published>2026-11-26T07:33:00+01:00</published>
+		<updated>2026-11-26T07:33:00+01:00</updated>
+		<summary>Heroic Games Launcher ist ein freier und plattformunabhängiger Client für Epic, GOG und Amazon. Mit diesem können Spiele verwaltet und gestartet werden, ohne die offiziellen Clients Epic Games Launcher, GOG Galaxy und Amazon-Games-App installieren zu müssen – nicht nur auf Windows-Systemen, sondern auch unter macOS und Linux.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>Linux Mint 27 „Adrien“ Beta</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/betriebssysteme/linux-mint/" />
+		<id>tag:computerbase.de,2026:downloadversion-107761</id>
+		<published>2026-11-26T07:15:00+01:00</published>
+		<updated>2026-11-26T07:15:00+01:00</updated>
+		<summary>Linux Mint ist eine auf Ubuntu LTS basierende Linux-Distribution mit der eigens entwickelten Desktop-Umgebung Cinnamon. Neben dem Flaggschiff Cinnamon stehen die Desktop-Umgebungen Mate und Xfce zur Auswahl. Linux Mint gilt als besonders einsteigerfreundlich und eignet sich auch für Windows-Umsteiger.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>Microsoft Edge 158.0.4370.45</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/browser/microsoft-edge/" />
+		<id>tag:computerbase.de,2026:downloadversion-107760</id>
+		<published>2026-11-26T07:12:00+01:00</published>
+		<updated>2026-11-26T07:12:00+01:00</updated>
+		<summary>Microsoft ersetzt den ausgedienten Edge (Legacy) durch den Edge, der nun auch Multiplattform-Support bietet. Jedoch wird nun der Chromium-Unterbau genutzt, welcher auch bei Brave, Chrome oder Vivaldi zum Einsatz kommt. Damit sollen die Leistungsfähigkeit und der Beliebtheitsgrad des Edge gesteigert werden.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>Bazzite 45.20261125</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/betriebssysteme/bazzite/" />
+		<id>tag:computerbase.de,2026:downloadversion-107759</id>
+		<published>2026-11-26T07:10:00+01:00</published>
+		<updated>2026-11-26T07:10:00+01:00</updated>
+		<summary>Bazzite ist eine für Linux-Gaming und Handhelds optimierte Distribution auf Basis von Fedora Atomic Desktop. Ziel ist die Bereitstellung eines mit Abschluss der Installation spielbereiten Systems auf einer breiten Bandbreite an Hardware.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>ProtonVPN 5.1.10</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/systemtools/netzwerk/protonvpn/" />
+		<id>tag:computerbase.de,2026:downloadversion-107758</id>
+		<published>2026-11-26T07:09:00+01:00</published>
+		<updated>2026-11-26T07:09:00+01:00</updated>
+		<summary>ProtonVPN ist eine kostenlose Anwendung zur Verschlüsselung von Internetverbindungen. Sie ging aus dem Dienst ProtonMail hervor, der sehr großen Wert auf Sicherheit legt. Der VPN-Dienst verschlüsselt die Internetverbindung durch die Nutzung von gesicherten Tunnel-Systemen. Als Verschlüsselungstechnik kommt AES-256 zum Einsatz.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>MemTest86 Free 11.7 Build 2000</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/systemtools/memtest86/" />
+		<id>tag:computerbase.de,2026:downloadversion-107757</id>
+		<published>2026-11-26T07:07:00+01:00</published>
+		<updated>2026-11-26T07:07:00+01:00</updated>
+		<summary>Memtest86 testet den verbauten Arbeitsspeicher auf seinen Zustand und meldet etwaige Fehler. Nach dem Download wird damit zunächst ein Boot-Stick erstellt, anschließend wird von diesem MemTest86 gestartet. Nach der Überprüfung wird eine Zusammenfassung der Test-Ergebnisse ausgegeben.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>Internet Download Manager 6.43 Build 19</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/office/dateitransfer/internet-download-manager/" />
+		<id>tag:computerbase.de,2026:downloadversion-107756</id>
+		<published>2026-11-26T06:59:00+01:00</published>
+		<updated>2026-11-26T06:59:00+01:00</updated>
+		<summary>Mit dem Internet Download Manager (IDM) lässt sich nahezu jede Datei in Windeseile herunterladen. Nicht nur werden Downloads beschleunigt, auch lassen sich von fast jeder Webseite per Mausklick eingebettete Videos herunterladen, sofern das erforderliche IDM-Plug-in im Browser installiert ist.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>Discord 1.0.9270</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/kommunikation/discord/" />
+		<id>tag:computerbase.de,2026:downloadversion-107755</id>
+		<published>2026-11-26T06:56:00+01:00</published>
+		<updated>2026-11-26T06:56:00+01:00</updated>
+		<summary>Bei Discord handelt es sich um eine Kommunikationssoftware, die sich vor allem an Gamer richtet und sich erfolgreich als Konkurrent zu TeamSpeak, Mumble und dem Steam Chat etabliert hat. Das Programm ist kostenlos verfügbar und bietet zahlreiche Komfortfunktionen wie eine Freundesliste und ein In-Game-Overlay.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>Discord 0.0.424 (macOS)</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/kommunikation/discord/" />
+		<id>tag:computerbase.de,2026:downloadversion-107754</id>
+		<published>2026-11-26T06:55:00+01:00</published>
+		<updated>2026-11-26T06:55:00+01:00</updated>
+		<summary>Bei Discord handelt es sich um eine Kommunikationssoftware, die sich vor allem an Gamer richtet und sich erfolgreich als Konkurrent zu TeamSpeak, Mumble und dem Steam Chat etabliert hat. Das Programm ist kostenlos verfügbar und bietet zahlreiche Komfortfunktionen wie eine Freundesliste und ein In-Game-Overlay.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>Discord 1.0.171 (Linux)</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/kommunikation/discord/" />
+		<id>tag:computerbase.de,2026:downloadversion-107753</id>
+		<published>2026-11-26T06:54:00+01:00</published>
+		<updated>2026-11-26T06:54:00+01:00</updated>
+		<summary>Bei Discord handelt es sich um eine Kommunikationssoftware, die sich vor allem an Gamer richtet und sich erfolgreich als Konkurrent zu TeamSpeak, Mumble und dem Steam Chat etabliert hat. Das Programm ist kostenlos verfügbar und bietet zahlreiche Komfortfunktionen wie eine Freundesliste und ein In-Game-Overlay.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>ZenTimings 143.751 Beta</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/systemtools/zentimings/" />
+		<id>tag:computerbase.de,2026:downloadversion-107752</id>
+		<published>2026-11-26T06:54:00+01:00</published>
+		<updated>2026-11-26T06:54:00+01:00</updated>
+		<summary>ZenTimings ist ein Tool zum Auslesen der Timings und technischen Daten von RAM auf AM4- und AM5-Mainboards. Dabei wird eine Informationstiefe erreicht, die andere Programme nicht liefern können. Für Übertaktungs-Enthusiasten ist ZenTimings somit Pflicht, sofern eine aktuelle AMD-Plattform verwendet wird.</summary>
+		
+		
+		
+	</entry>
+	<entry>
+		<title>Lutris 0.5.23 (Linux)</title>
+		<link rel="alternate" type="text/html" href="https://www.computerbase.de/downloads/games/lutris/" />
+		<id>tag:computerbase.de,2026:downloadversion-107751</id>
+		<published>2026-11-26T06:52:00+01:00</published>
+		<updated>2026-11-26T06:52:00+01:00</updated>
+		<summary>Lutris ist ein freier Videospiel-Bibliotheksmanager für Linux und ermöglicht die Installation, Verwaltung und Nutzung von Spielen verschiedener Quellen über eine einheitliche Oberfläche. Steam, Epic, GOG oder Ubisoft Connect werden dabei ebenso unterstützt, wie freie und native Linux-Titel oder Emulatoren wie DOSBox oder ScummVM.</summary>
+		
+		
+		
+	</entry>
+
+</feed>
